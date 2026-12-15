@@ -6,19 +6,18 @@
     "slug": "police-cad-frontend",
     "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 338,
-    "timeDay": 200,
-    "timeWeek": 202,
-    "timeMonth": 176,
+    "timeDay": 183,
+    "timeWeek": 198,
+    "timeMonth": 175,
     "timeYear": 338,
     "dailyMinutesDown": {
       "2026-04-13": 7,
-      "2026-04-20": 47,
-      "2026-12-15": 2
+      "2026-04-20": 47
     }
   },
   {
@@ -33,8 +32,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 166,
-    "timeDay": 123,
-    "timeWeek": 120,
+    "timeDay": 0,
+    "timeWeek": 102,
     "timeMonth": 128,
     "timeYear": 166,
     "dailyMinutesDown": {
@@ -53,8 +52,8 @@
     "uptimeMonth": "99.87%",
     "uptimeYear": "99.55%",
     "time": 127,
-    "timeDay": 101,
-    "timeWeek": 127,
+    "timeDay": 120,
+    "timeWeek": 120,
     "timeMonth": 130,
     "timeYear": 127,
     "dailyMinutesDown": {
