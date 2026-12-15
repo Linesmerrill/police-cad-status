@@ -4,7 +4,7 @@
     "url": "https://www.linespolice-cad.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/www.linespolice-cad.com.ico",
     "slug": "police-cad-frontend",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -17,7 +17,8 @@
     "timeYear": 338,
     "dailyMinutesDown": {
       "2026-04-13": 7,
-      "2026-04-20": 47
+      "2026-04-20": 47,
+      "2026-12-15": 0
     }
   },
   {
@@ -46,11 +47,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/police-cad-app-api-bc6d659b60b3.herokuapp.com.ico",
     "slug": "discord-bot",
     "status": "up",
-    "uptime": "99.54%",
+    "uptime": "99.55%",
     "uptimeDay": "98.09%",
     "uptimeWeek": "99.46%",
     "uptimeMonth": "99.87%",
-    "uptimeYear": "99.54%",
+    "uptimeYear": "99.55%",
     "time": 127,
     "timeDay": 101,
     "timeWeek": 127,
